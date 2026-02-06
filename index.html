@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For You</title>
+  <style>
+    body {
+      background-color: black;
+      color: white;
+      text-align: center;
+      font-family: Arial, sans-serif;
+    }
+
+    img {
+      width: 250px;
+      margin-top: 40px;
+    }
+
+    .click-text {
+      margin-top: 30px;
+      font-size: 22px;
+      color: yellow;
+      cursor: pointer;
+      text-decoration: underline;
+    }
+
+    .message {
+      display: none;
+      margin: 30px;
+      font-size: 16px;
+      line-height: 1.6;
+      color: #ddd;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Batman Image -->
+  <img src="https://i.imgur.com/8RKXAIV.png" alt="Batman">
+
+  <!-- Click Text -->
+  <div class="click-text" onclick="showMessage()">
+    Click here 💛
+  </div>
+
+  <!-- Hidden Message -->
+  <div class="message" id="msg">
+    Sorry Anshu, I’m really sorry for everything.<br><br>
+
+    I don’t want to end this relationship, babe.  
+    Can we stay together?<br>
+    I love you. I can’t say that I can’t live without you,  
+    but I am sure that my life feels empty and boring without you.<br><br>
+
+    So babe, let’s stay together.  
+    I love you so much.<br><br>
+
+    Whatever happened, please forget it — I will forget it too.  
+    If you want to walk away because of such a small thing,  
+    I won’t force you.  
+    It’s your heart, and I respect your decision.<br><br>
+
+    So the choice is yours.
+  </div>
+
+  <script>
+    function showMessage() {
+      document.getElementById("msg").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
